@@ -28,7 +28,7 @@ def main() -> None:
         shown += 1
         if shown >= args.limit:
             break
-    print(f"\nShown {shown} rows. Full live registry: https://specstream.ai/data/book")
+    print(f"\nShown {shown} rows. Full live registry: https://specstream.ai/data/book-work")
 
 
 if __name__ == "__main__":

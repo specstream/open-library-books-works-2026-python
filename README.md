@@ -1,10 +1,10 @@
 # Open Library Books and Works 2026 Python CLI
 
-Zero dependency Python CLI and starter kit for querying the **open-library-books-works-2026** zero PII open dataset (42,128,350 live records on [SpecStream](https://specstream.ai/data/book)).
+Zero dependency Python CLI and starter kit for querying the **open-library-books-works-2026** zero PII open dataset (42,128,350 live records on [SpecStream](https://specstream.ai/data/book-work)).
 
 ## Live registry and dataset links
 
-- Live full registry hub (42,128,350 records): [https://specstream.ai/data/book](https://specstream.ai/data/book)
+- Live full registry hub (42,128,350 records): [https://specstream.ai/data/book-work](https://specstream.ai/data/book-work)
 - Interactive browser lookup tool: [https://specstream.ai/tools](https://specstream.ai/tools)
 - Hugging Face 5,000 row sample: [https://huggingface.co/datasets/SpecStreamAI/open-library-books-works-2026](https://huggingface.co/datasets/SpecStreamAI/open-library-books-works-2026)
 - Kaggle 5,000 row dataset: [https://www.kaggle.com/datasets/specstream/open-library-books-works-2026](https://www.kaggle.com/datasets/specstream/open-library-books-works-2026)
